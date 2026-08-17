@@ -242,7 +242,7 @@ async function run() {
       console.log(`Example app listening on port ${port}`);
     });
 
-    console.log("Pinged your deployment. You successfully connected to MongoDB!");
+   
   } finally {
     // await client.close();
   }
